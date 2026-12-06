@@ -66,7 +66,7 @@ En los menús: flechas para navegar, `Enter` para seleccionar y `Esc` para pausa
 | Javier Monrió | [@javiermonrio](https://github.com/javiermonrio) |
 | Pablo Crespo | [@Pablo-crespo02](https://github.com/Pablo-crespo02) |
 | Gonzalo Castro | — |
-| Javier Lerín Alonso | — |
+| Javier Lerín Alonso | [@JavierLerinAlonso](https://github.com/https://github.com/JavierLerinAlonso)  |
 | Cecilia Barrio | — |
 
 ## Aviso
