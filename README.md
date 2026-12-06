@@ -4,7 +4,7 @@ Videojuego de estrategia para dos jugadores en C++ y SFML, inspirado en el clás
 
 Proyecto académico desarrollado en la Universidad Politécnica de Madrid para la asignatura de Infromática Industrial y de Comunicaciones (ETSIDI).
 
-![Captura del juego](docs/captura.png)
+<img width="1920" height="1080" alt="Captura de pantalla (3)" src="https://github.com/user-attachments/assets/c623390c-b4d2-4dd4-8915-9223d82d07dc" />
 
 ## Características
 
@@ -47,6 +47,9 @@ El método virtual `clonar()` aplica el patrón **Prototype** para copiar el est
 | Hechizo | `Q` | `M` |
 
 En los menús: flechas para navegar, `Enter` para seleccionar y `Esc` para pausa o volver.
+
+<img width="1920" height="1080" alt="Captura de pantalla (4)" src="https://github.com/user-attachments/assets/a07f396a-5056-4057-af8f-ca3c85d76a47" />
+
 
 ## Compilación
 
